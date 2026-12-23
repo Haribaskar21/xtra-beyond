@@ -8,7 +8,6 @@ A responsive React homepage for a construction company. It follows the broad con
 - CSS (Grid, Flexbox, media queries and transitions)
 - lucide-react icons
 
-No TypeScript, Next.js, backend or database is used.
 
 ## Requirements
 - Node.js 18.18+ (Node 20 LTS recommended)
@@ -68,5 +67,3 @@ This is a frontend-only project and currently has no API endpoints. The contact 
 - The hero story control opens a modal instead of playing a hosted video.
 - Images and fonts need an internet connection.
 
-## Interview preparation
-See [INTERVIEW_GUIDE.md](./INTERVIEW_GUIDE.md) for a short project introduction, design rationale, React concepts, interaction explanations, likely questions and known limitations.
