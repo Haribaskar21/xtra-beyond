@@ -1,13 +1,15 @@
 # Dependencies
 node_modules/
 
+# Environment variables
+.env
+.env.*
+!.env.example
+
 # Build output
 dist/
 build/
-
-# Environment files
-.env
-.env.*
+coverage/
 
 # Logs
 *.log
@@ -16,10 +18,28 @@ yarn-debug.log*
 yarn-error.log*
 pnpm-debug.log*
 
+# Package managers
+.pnpm-store/
+
+# Caches
+.cache/
+*.tsbuildinfo
+.eslintcache
+
 # IDE and editor files
 .vscode/
 .idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
 
-# OS files
+# Operating system files
 .DS_Store
 Thumbs.db
+
+# Local runtime files
+*.pid
+*.seed
+*.pid.lock
