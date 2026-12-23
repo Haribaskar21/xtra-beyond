@@ -275,10 +275,6 @@ function App() {
               </button>
             </div>
             <div className="hero-foot">
-              <span>
-                SCROLL TO EXPLORE <ArrowDown size={13} />
-              </span>
-              <span>13° 04' N&nbsp;&nbsp; 80° 16' E</span>
             </div>
           </div>
           <div className="hero-visual">
@@ -297,11 +293,8 @@ function App() {
               </small>
             </div>
             <div className="hero-index">
-              <b>01</b>
-              <span> / 04</span>
             </div>
           </div>
-          <div className="hero-side">XTRA CONSTRUCT — BEYOND THE BLUEPRINT</div>
         </section>
         <section className="ticker" aria-label="Our values">
           <div className="ticker-track">
