@@ -41,29 +41,3 @@ No environment variables are required. Google Fonts and Unsplash images are load
 
 ## API documentation
 This is a frontend-only project and currently has no API endpoints. The contact form uses native browser validation and shows a local confirmation message; it does not send or persist enquiries. A production implementation could submit the form to `POST /api/enquiries` with `name`, `email`, `service`, `budget` and `message` fields, then display the server response. That endpoint is a proposed integration, not implemented in this repository.
-
-## Deployment
-### Vercel
-1. Push the project to a GitHub repository.
-2. Import the repository in Vercel.
-3. Select **Vite** (or Other), set build command to `npm run build` and output directory to `dist`.
-4. Deploy. No environment variables are required.
-
-### Netlify
-1. Import the GitHub repository.
-2. Set build command to `npm run build` and publish directory to `dist`.
-3. Deploy. No environment variables are required.
-
-## Assumptions
-- The requested deliverable is the homepage, not a complete multi-page website.
-- The page should preserve the construction-company subject and key homepage content while having a distinct visual design.
-- Company statistics, projects, testimonials, partner names, email and phone are illustrative placeholders. Replace them with accurate details before submission.
-- External construction/architecture photography is representative and is not claimed to be the original reference site's licensed photography.
-
-## Known limitations
-- No backend, database, CMS or API integration is included.
-- The contact form does not send emails or save submissions.
-- Project cards link to the contact section; there are no individual project pages.
-- The hero story control opens a modal instead of playing a hosted video.
-- Images and fonts need an internet connection.
-
